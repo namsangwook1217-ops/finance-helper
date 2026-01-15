@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Dashboard | 생존코딩 오준석</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <p>2026. 01. 15</p>
+            <h1>Premium Finance Report</h1>
+            <p>생존코딩 오준석님을 위한 맞춤형 분석 대시보드</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <!-- 보유 종목 -->
+            <div class="card" style="animation-delay: 0.1s;">
+                <div class="section-label">Current Portfolio</div>
+                <div class="card-title">보유 종목 현황</div>
+                <div id="holdings-list" class="stock-list">
+                    <!-- Dynamic Content -->
+                    <p style="color: var(--text-secondary);">데이터 로딩 중...</p>
+                </div>
+            </div>
+
+            <!-- 관심 종목 -->
+            <div class="card" style="animation-delay: 0.2s;">
+                <div class="section-label">Market Watchlist</div>
+                <div class="card-title">관심 종목 분석</div>
+                <div id="watchlist-list" class="stock-list">
+                    <!-- Dynamic Content -->
+                    <p style="color: var(--text-secondary);">데이터 로딩 중...</p>
+                </div>
+            </div>
+
+            <!-- 투자 조언 -->
+            <div class="card advice-section" style="animation-delay: 0.3s;">
+                <div class="section-label">Strategy Advice</div>
+                <div class="card-title">종합 투자 조언</div>
+                <div class="advice-text">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
