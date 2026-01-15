@@ -4,6 +4,7 @@
 ### 사용 가능한 스킬
 - report: 주식 정보를 분석하여 투자 조언을 포함한 자세한 보고서를 생성합니다
 - toss-capture: 토스증권에서 종목을 검색하여 차트를 캡쳐합니다
+- sync-dashboard: 생성된 JSON 리포트 데이터를 대시보드용 JavaScript 파일(data.js)로 동기화합니다
 
 ### 보고서 위치
 - report/YYYY-MM-DD.json
