@@ -15,6 +15,8 @@ description: 생성된 JSON 리포트 데이터를 대시보드용 JavaScript �
 ## How to use it
 
 1. 가장 최근에 생성된 `report/YYYY-MM-DD.json` 파일을 식별합니다.
-2. 해당 파일의 내용을 읽어 `const REPORT_DATA = { ... };` 형식의 문자열로 변환합니다.
-3. 변환된 내용을 `dashboard/data.js` 파일에 덮어씁니다.
-4. 작업 완료 후 대시보드가 성공적으로 업데이트되었음을 보고합니다.
+2. 기존 `dashboard/data.js` 파일의 `const REPORTS_HISTORY = [...];` 배열 내용을 읽어옵니다.
+3. 새로운 리포트 데이터가 이미 배열에 존재하는지 날짜(date)로 확인합니다.
+4. 존재하지 않는다면 배열에 추가하고, 존재한다면 해당 날짜의 데이터를 업데이트합니다.
+5. 최종 배열을 `const REPORTS_HISTORY = [ ... ];` 형식의 문자열로 변환하여 `dashboard/data.js` 파일에 덮어씁니다.
+6. 작업 완료 후 대시보드의 데이터 역사에 새로운 리포트가 성공적으로 통합되었음을 보고합니다.

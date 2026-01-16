@@ -10,9 +10,16 @@
 <body>
     <div class="container">
         <header>
-            <p>2026. 01. 15</p>
+            <div class="header-top">
+                <div class="date-selector-wrapper">
+                    <select id="date-selector" class="date-select">
+                        <!-- Options will be populated by script.js -->
+                    </select>
+                </div>
+                <div class="user-badge">생존코딩 오준석님</div>
+            </div>
             <h1>Premium Finance Report</h1>
-            <p>생존코딩 오준석님을 위한 맞춤형 분석 대시보드</p>
+            <p id="report-overview">보고서 데이터를 불러오는 중입니다...</p>
         </header>
 
         <div class="dashboard-grid">
