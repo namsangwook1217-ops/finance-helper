@@ -56,7 +56,7 @@ function renderDashboard(data) {
                         <span class="badge ${stock.advice.includes('HOLD') ? 'hold' : 'buy'}">${stock.advice}</span>
                     </div>
                     <div class="reason-text">
-                        ${stock.reason}
+                        ${stock.reason.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}
                     </div>
                     ${stock.image ? `
                     <div class="chart-container">
@@ -87,7 +87,7 @@ function renderDashboard(data) {
                         <span class="badge buy">${stock.advice}</span>
                     </div>
                     <div class="reason-text">
-                        ${stock.reason}
+                        ${stock.reason.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}
                     </div>
                     ${stock.image ? `
                     <div class="chart-container">
