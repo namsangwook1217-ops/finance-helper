@@ -3,6 +3,10 @@
 맞춤형 주식 분석 및 리포팅 시스템입니다. 
 주요 종목의 데이터를 분석하고, 최신 차트를 캡처하여 프리미엄 대시보드 형태로 제공합니다.
 
+[![Finance Helper 프로젝트 소개 영상](https://img.youtube.com/vi/24RQgvNhTaE/0.jpg)](https://youtu.be/24RQgvNhTaE)
+
+> 📺 [유튜브에서 프로젝트 소개 영상 보기](https://youtu.be/24RQgvNhTaE)
+
 ## 🚀 시작하기
 
 이 프로젝트를 자신의 환경에 맞게 설정하려면 다음 단계를 따르세요:
